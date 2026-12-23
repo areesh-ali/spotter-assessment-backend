@@ -2,6 +2,10 @@
 
 Django API that compares up to three driving routes for a truck trip, scores the weather each one will meet, and ranks them.
 
+- Live app: https://spotter-assessment-frontend.vercel.app
+- Live API: https://spotter-assessment-backend.vercel.app/api/health
+- Frontend repository: https://github.com/areesh-ali/spotter-assessment-frontend
+
 ## Run locally
 
 Requires Python 3.12 or newer.
